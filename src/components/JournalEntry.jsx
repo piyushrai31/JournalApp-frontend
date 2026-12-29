@@ -1,6 +1,7 @@
 import { Calendar, Star, StarCheck } from 'lucide-react';
 import { useState } from 'react';
 
+
 export default function JournalEntry({ mood, title, description }) {
 
     const [selected, setSelected] = useState(false);
@@ -11,7 +12,6 @@ export default function JournalEntry({ mood, title, description }) {
         Reflective: 'bg-[#e3e9ee] text-[#3f5463] dark:bg-[#334653] dark:text-[#d4e6f4]',
         Low: 'bg-[#efdfdf] text-[#723f43] dark:bg-[#51363b] dark:text-[#f7d7dc]',
     }
-
 
     return (
         <>
@@ -30,12 +30,12 @@ export default function JournalEntry({ mood, title, description }) {
                 <div>{title}</div>
                 <div>{description}</div>
             </div>
-            <div className="relative max-w-[59%] max-sm:max-w-none">
+            {/* <div className="relative max-w-[59%] max-sm:max-w-none">
                 <p className="mb-4 flex items-center gap-2 text-sm font-bold tracking-[.09em] text-sage-ink uppercase"></p>
                 <h1 className="font-serif text-4xl leading-tight tracking-[-.055em] sm:text-5xl xl:text-[56px]">A moment for <em className="text-[#456346] dark:text-sage-ink">you.</em></h1>
                 <p className="mt-3 max-w-sm text-[15px] leading-relaxed text-[#435445] dark:text-ink">Make space for your thoughts, the small joys, and everything in between.</p>
                 <button className="mt-3 inline-flex min-h-11 items-center gap-2 rounded-lg font-bold text-[#315038] underline-offset-4 hover:underline dark:text-sage-ink">Start writing </button>
-            </div>
+            </div> */}
         </>
     )
 }
