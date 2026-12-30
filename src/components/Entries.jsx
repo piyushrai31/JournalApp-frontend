@@ -1,6 +1,7 @@
 import { useState } from "react";
 import JournalEntry from "./JournalEntry";
 import MoodCheckIn from "./MoodCheckIn";
+import PromptEntry from "./PromptEntry";
 
 export default function Entries() {
 
@@ -43,7 +44,7 @@ export default function Entries() {
         </div>
       </div>
       <div>
-        <MoodCheckIn/>
+        <PromptEntry/>
         <MoodCheckIn/>
       </div>
     </div>
