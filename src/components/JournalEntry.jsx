@@ -15,10 +15,10 @@ export default function JournalEntry({ mood, title, description }) {
 
     return (
         <>
-            <div className="border-1 border-s-5 rounded-xl p-3 bg-white w-200 m-10 hover:border-amber-200">
+            <div className="border border-s-5 rounded-xl p-3 bg-green-800 w-200 my-5 hover:border-amber-200">
                 <div className="flex flex-wrap items-start justify-center gap-x-3 gap-y-1">
                     <div className="flex min-w-[min(100%,12rem)] flex-1 items-start gap-3">
-                        <Calendar className="text-black-600" />
+                        <Calendar className="text-white" />
                         <div>December 27, 2026</div>
                         <div className={`${moodStyle[mood]} rounded-xl px-2`}>{mood}</div>
                     </div>

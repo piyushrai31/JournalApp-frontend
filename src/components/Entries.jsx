@@ -23,16 +23,16 @@ export default function Entries() {
   }
 
   return (
-    <div className="flex flex-row border-1 border-cyan-500 rounded-2xl w-250">
+    <div className="flex flex-row justify-between p-1 m-1">
       <div>
-        <div className="flex flex-row gap-2">
+        <div className="flex flex-row justify-between">
           <div>
-            <p>Journal Entries</p>
-            <p>Entries Count</p>
+            <p className="text-2xl text-white font-bold">Journal Entries</p>
+            <p className="text-white">Entries Count: {entries.length}</p>
           </div>
           <div>
-            <span>Search Entries</span>
-            <span>All moods</span>
+            <span className="mx-2 text-white">Search Entries</span>
+            <span className="text-white">All moods</span>
           </div>
         </div>
         <div>

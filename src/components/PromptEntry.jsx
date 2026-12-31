@@ -7,20 +7,20 @@ export default function PromptEntry() {
     const [promtIndex, setPromptIndex]= useState(0);
 
     return (
-        <div className="bg-red-400 rounded-xl">
-            <div className="flex flex-row gap-2">
+        <div className="bg-green-800 rounded-xl p-2 m-2">
+            <div className="flex flex-row gap-2 py-1">
                 <StarsIcon />
                 <p>WRITING PROMPT</p>
             </div>
             <div>
-                <span>{prompts[promtIndex]}</span>
+                <span className="text-xl font-light">{prompts[promtIndex]}</span>
             </div>
-            <div className="flex justify-between ">
+            <div className="flex justify-between py-1 ">
                 <button className="flex gap-1">
-                    <span className="hover:underline">Write about it</span>
+                    <span className="hover:underline cursor-pointer">Write about it</span>
                     <ArrowRightIcon />
                 </button>
-                <span className="hover:underline" onClick={()=> 
+                <span className="hover:underline cursor-pointer" onClick={()=> 
                     {
                     if(promtIndex === prompts.length-1){
                         setPromptIndex(0);

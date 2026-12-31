@@ -13,17 +13,17 @@ export default function MoodCheckIn() {
     }
 
     return (
-        <div className="bg-yellow-900 rounded-xl ">
+        <div className="bg-yellow-900 rounded-xl p-2 m-2">
             <div>
-                <div className="flex flex-row gap-1">
+                <div className="flex flex-row gap-1 py-1">
                     <SmileIcon />
                     <p>MOOD CHECK IN</p>
                 </div>
                 <div>
-                    <h2 className="text-xl">How are you feeling?</h2>
+                    <h2 className="text-xl py-1">How are you feeling?</h2>
                 </div>
             </div>
-            <div className="flex flew-row">
+            <div className="flex flew-row py-1">
                 {moods.map(mood =>
                    <p className={`${moodStyle[mood]} rounded-xl m-1 px-2 hover:ring-1`}>{mood}</p>
                 )}
