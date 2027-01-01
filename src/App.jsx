@@ -10,7 +10,7 @@ function App() {
   const moods = ['Calm', 'Grateful', 'Hopeful', 'Reflective', 'Low']
   return (
     <div className="flex">
-      <div className="bg-green-800 w-full h-200" >
+      {/* <div className="bg-green-800 w-full h-200" >
         <SideBar/>
       </div>
       <div className="bg-green-950 w-full h-full">
@@ -18,8 +18,8 @@ function App() {
         <WelcomeCard />
         <DailyQuotesAndLocation quote="Here goes your random quote." />
         <Entries />
-      </div>
-      {/* <FormComp mood={moods[0]}/> */}
+      </div> */}
+      <FormComp mood={moods[0]}/>
     </div>
   )
 }
